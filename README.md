@@ -10,4 +10,6 @@ Install via Settings → Widgets → Browse community widgets on [Tesserae](http
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
+
+AGPL-3.0-or-later. See [LICENSE](LICENSE).
+
